@@ -1,0 +1,42 @@
+@baseUrl = http://localhost:5000/api/tasks
+@taskId = REPLACE_WITH_CREATED_TASK_ID
+
+### 1. CREATE Task (201 Created)
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "title": "Design REST API Architecture",
+  "description": "Set up Express routes, Mongoose schema, and error middleware.",
+  "isCompleted": false,
+  "dueDate": "2026-12-20T17:00:00.000Z"
+}
+
+### 1b. CREATE Task - Validation Failure Test (400 Bad Request)
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "description": "Missing required title field"
+}
+
+### 2a. READ ALL Tasks (200 OK)
+GET {{baseUrl}}
+
+### 2b. READ ALL Tasks - Filtered by Completion (200 OK)
+GET {{baseUrl}}?completed=true
+
+### 3. READ INDIVIDUAL Task (200 OK or 404 Not Found)
+GET {{baseUrl}}/{{taskId}}
+
+### 4. UPDATE Task (200 OK)
+PATCH {{baseUrl}}/{{taskId}}
+Content-Type: application/json
+
+{
+  "isCompleted": true,
+  "title": "Design & Test REST API Architecture"
+}
+
+### 5. DELETE Task (200 OK)
+DELETE {{baseUrl}}/{{taskId}}

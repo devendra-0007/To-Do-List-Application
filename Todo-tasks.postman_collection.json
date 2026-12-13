@@ -1,0 +1,132 @@
+{
+  "info": {
+    "_postman_id": "a542557f-e5d8-4b3a-aace-2643d5aa81fa",
+    "name": "Todo-tasks",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "58096547"
+  },
+  "item": [
+    {
+      "name": "Creating Tasks",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \" Todo-Task REST API Server\",\n  \"description\": \"Configure Express routes, MongoDB persistence on port 5002, and Postman verification.\",\n  \"isCompleted\": false,\n  \"dueDate\": \"2026-12-15\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5002/api/tasks",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5002",
+          "path": [
+            "api",
+            "tasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Tasks",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Completed Tasks",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Tasks by id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Task by id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \" Todo-Task REST API Server\",\n  \"description\": \"Configure Express routes, MongoDB persistence on port 5002, and Postman verification.\",\n  \"isCompleted\": false,\n  \"dueDate\": \"2026-12-15\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5002/api/tasks/6b1b9ecdec79116a0564473a",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5002",
+          "path": [
+            "api",
+            "tasks",
+            "6b1b9ecdec79116a0564473a"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Tasks by id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Book dentist appointment\",\n  \"description\": \"Schedule a routine checkup for next month.\",\n  \"isCompleted\": true,\n  \"dueDate\": \"2026-12-15T11:00:00.000Z\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5002/api/tasks/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5002",
+          "path": [
+            "api",
+            "tasks",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
